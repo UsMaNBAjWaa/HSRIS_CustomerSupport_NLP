@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Generated output files (large — don't commit)
+*.png
+*.jpg
+*.csv
+*.txt
+*.zip
+
+# GloVe vectors (very large — add via Kaggle datasets instead)
+glove*.txt
+glove*.zip
+
+# Intermediate build files
+HSRIS_complete_part_A.py
+HSRIS_complete_part_B.py
